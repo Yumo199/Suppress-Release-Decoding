@@ -1,0 +1,5 @@
+torch>=2.1
+transformers>=4.46
+numpy
+lm_eval[ifeval]
+dill
