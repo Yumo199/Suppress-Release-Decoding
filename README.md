@@ -1,7 +1,7 @@
 # Suppress-Release Decoding (SRD)
 
 Code for **Lost in the Canvas: Suppress-Release Decoding Against Length-Induced Degeneration in Diffusion Language
-Models** (Yumo Fan, Zhiyun Jiang, Zhenzhong Lan, AAAI 2027). Extended version with appendix: arXiv link coming.
+Models** (Yumo Fan, Zhiyun Jiang, Zhenzhong Lan, AAAI 2027). Extended version with appendix: [arXiv:2612.16437](https://arxiv.org/abs/2612.16437).
 
 Masked diffusion language models decode by committing every token whose confidence clears a threshold. As the preset
 generation length grows, open-ended outputs degrade: global decoding commits far-ahead EOS too early and truncates the
